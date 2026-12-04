@@ -1,0 +1,3 @@
+<resources>
+    <string name="service_description">Reads text on screen so it can be translated on your phone. Nothing leaves your device except one-time language downloads.</string>
+</resources>
